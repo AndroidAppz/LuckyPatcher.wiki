@@ -1,0 +1,1 @@
+Just install "Google Play Installer vx.x.x (Google Play Store vx.x.x)", run and reboot !
